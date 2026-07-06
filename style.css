@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    height: 100dvh;
+    font-family: "Google Sans", sans-serif;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* justify-content: center; */
+    padding: 1rem;
+    width: 100%;
+    height: 100%;
+
+    background-color: hsl(193, 100%, 98%);
+}
+
+.search-container .search-input {
+    margin: 2rem;
+    width: 500px;
+    padding: 1rem 2rem;
+    border: none;
+    outline: none;
+    border-radius: 15px;
+    font-size: 16px;
+    font-weight: bold;
+
+    border: .5px solid black;
+}
+
+.search-input:focus {
+    border-color: #3b82f6;
+}
+
+.result-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+}
+
+
+.result-container ul {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 2rem;
+
+    width: 100%;
+    
+}
+
+.result-container ul li {
+    list-style: none;
+    /* background-color: red; */
+    width: 100%;
+    text-align: center;
+    
+}
+
+.result-container ul li a {
+    text-decoration: none;
+    color: black;
+    font-size: 2rem;
+    font-weight: bold;
+    text-transform: capitalize;
+}
